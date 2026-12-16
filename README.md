@@ -1,28 +1,25 @@
-# Olá, sou João Damásio 👋
+[![João Vitor Damásio — Desenvolvedor web. HTML, CSS, JavaScript, React, Next.js e Git. Acesse meu portfólio.](./assets/jvd.webp)](https://tibito013.github.io/)
 
-Estudante de **Análise e Desenvolvimento de Sistemas na FIAP**, com experiência em **suporte técnico** e conhecimentos em **HTML, CSS e JavaScript**.
+Estudo **Análise e Desenvolvimento de Sistemas na FIAP** e busco um **estágio em desenvolvimento front-end ou full-stack**.
 
-Busco oportunidades de **estágio em desenvolvimento front-end ou full-stack**, com interesse em transformar necessidades dos usuários em soluções web claras e funcionais.
+No suporte técnico, aprendi a observar onde as pessoas travam. Hoje, quando desenvolvo uma interface, testo se dá para concluir a tarefa pelo celular e se fica claro como corrigir um erro.
 
-## Minha trajetória
-
-Minha experiência em suporte técnico orienta meu interesse por resolução de problemas e pela experiência de quem utiliza a tecnologia. Estou construindo minha trajetória em desenvolvimento por meio dos estudos e de projetos práticos.
-
-## Tecnologias
-
-- **HTML:** estrutura e conteúdo de páginas web.
-- **CSS:** apresentação visual e layouts responsivos.
-- **JavaScript:** interatividade e manipulação de elementos da página.
+[**Conheça meu portfólio ↗**](https://tibito013.github.io/) · [**Vamos conversar ↗**](https://tibito013.github.io/#contato)
 
 ## Projetos em destaque
 
-| Projeto | Descrição | Código |
-| --- | --- | --- |
-| Portfólio JV Dev | Portfólio pessoal com páginas demonstrativas para negócios e profissionais. | [Ver repositório](https://github.com/tibito013/tibito013.github.io) |
-| Jay Tattoo | Site de apresentação de trabalhos de tatuagem, com galeria interativa e acesso ao contato pelo WhatsApp. | [Ver repositório](https://github.com/tibito013/jay-tattoo) |
+<p align="center">
+  <a href="https://tibito013.github.io/#projetos"><img src="./assets/attuale.webp" width="32%" alt="Attuale Brasil — testar a demonstração do editor de propostas"></a>
+  <a href="https://soberana-futebol-feminino.vercel.app/"><img src="./assets/soberana.webp" width="32%" alt="Soberana — visitar o blog de futebol feminino"></a>
+  <a href="https://github.com/tibito013/fincontrol-fiap"><img src="./assets/fincontrol.webp" width="32%" alt="FinControl — ver o código do painel financeiro"></a>
+</p>
 
-## Objetivo profissional
+**Attuale Brasil · Editor de propostas**  
+Desenvolvi uma ferramenta para a equipe editar serviços e preços, calcular impostos e gerar propostas em HTML ou PDF. [Teste a demonstração com dados fictícios ↗](https://tibito013.github.io/#projetos)
 
-Contribuir com uma equipe de desenvolvimento, aprofundar meus fundamentos de programação e evoluir na construção de aplicações web.
+**Soberana · Blog de futebol feminino**  
+Criei um blog sobre a Seleção Brasileira e o São Paulo FC. Quem lê pode buscar uma jogadora pelo nome, filtrar as notícias por equipe e salvar matérias para ler depois. [Visite a Soberana ↗](https://soberana-futebol-feminino.vercel.app/)
 
-[Conheça meu portfólio](https://tibito013.github.io/)
+**FinControl · Projeto acadêmico da FIAP**  
+Implementei a tela de visão geral de um painel financeiro em HTML e Tailwind CSS. O protótipo usa dados fictícios para comparar receitas e despesas mês a mês. [Veja o código no GitHub ↗](https://github.com/tibito013/fincontrol-fiap)
+
